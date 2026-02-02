@@ -1,0 +1,181 @@
+html, body {
+  scroll-behavior: smooth;
+}
+
+:deep(.nav-btn .v-btn__overlay) {
+  background-color: transparent !important;
+  opacity: 0 !important;
+}
+
+:deep(.nav-btn) {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+:deep(.nav-btn::after) {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+
+  transition: width 0.3s ease;
+}
+
+:deep(.nav-btn:hover::after) {
+  width: 100%;
+}
+
+:deep(.nav-btn:hover) {
+  color: #8e44ad !important; /* optional hover text color */
+}
+
+.nav-btn.active-link {
+  color: #8e44ad !important; /* Vuetify primary blue */
+  font-weight: 600;
+  border-bottom: 2px solid #8e44ad;
+  transition: all 0.3s ease;
+}
+
+.login-btn {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover Effect: Zoom slightly */
+.login-btn:hover {
+  transform: scale(1.08);
+  background-color: transparent !important; /* No background color change */
+  box-shadow: none !important; /* No hover shadow */
+}
+
+
+/* Your existing banner styles */
+.gap-4 {
+  gap: 16px;
+}
+
+.banner-container {
+  position: relative;
+  height: 600px;
+  overflow: hidden;
+}
+
+.banner-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.banner-background::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.4) 100%);
+  z-index: 1;
+}
+
+.banner-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  width: 100%;
+}
+
+.banner-content :deep(*) {
+  position: relative;
+  z-index: 3;
+}
+.custom-app-bar {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000; /* ensure it's above all content */
+}
+
+.section-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #3e3a5b;
+}
+
+.section-subtitle {
+  color: #6c6a7c;
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.service-card {
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.service-title {
+  font-weight: 700;
+  color: #3e3a5b;
+  font-size: 1.25rem;
+}
+
+.service-text {
+  color: #6c6a7c;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #2d1f47;
+}
+
+.v-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.v-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+.stats-section {
+  background: linear-gradient(135deg, #4A4561);
+}
+
+.stat-item {
+  transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: scale(1.08);
+}
+
+.bg-colorss{
+  background-color: #F5F5F5;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px); /* bounce height */
+  }
+}
+
+.bounce-animation {
+  animation: bounce 3s ease-in-out infinite;
+}
+
